@@ -3,6 +3,7 @@ Installer MongoDB (Téléchargeable ici https://www.mongodb.org/downloads#produc
 
 Créer dans {MongoDB}/server/3.2/bin un dossier data avec à l'intérieur un dossier db et un dossier log
 Créer {MongoDB}/server/3.2/bin un fichier mongod.cfg contenant :
+    
     systemLog:
         destination: file
         path: {MongoDB}\Server\3.2\bin\data\log\mongod.log
